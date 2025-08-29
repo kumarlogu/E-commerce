@@ -1,0 +1,87 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+  body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+  header { background: #333; color: #fff; padding: 15px; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { margin: 0; font-size: 20px; }
+  #controls { display: flex; gap: 10px; }
+  select, input { padding: 5px; }
+  #products { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 15px; padding: 20px; }
+  .card { border: 1px solid #ccc; padding: 10px; border-radius: 5px; text-align: center; background: #fafafa; }
+  .card img { max-width: 100px; height: 100px; object-fit: contain; }
+  .card h3 { font-size: 14px; height: 40px; overflow: hidden; }
+  .card p { margin: 5px 0; font-weight: bold; }
+  .card button { padding: 5px 10px; background: #28a745; color: white; border: none; border-radius: 3px; cursor: pointer; }
+  .card button:hover { background: #218838; }
+  #cartDrawer { position: fixed; top: 0; right: -400px; width: 300px; height: 100%; background: white; border-left: 2px solid #ccc; padding: 20px; overflow-y: auto; transition: right 0.3s; }
+  #cartDrawer.active { right: 0; }
+  #cartItems { margin-bottom: 20px; }
+  #cartItems div { margin-bottom: 10px; }
+  #checkout { background: #007bff; color: #fff; padding: 10px; border: none; width: 100%; cursor: pointer; border-radius: 3px; }
+  #checkout:hover { background: #0056b3; }
